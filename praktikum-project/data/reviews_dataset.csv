@@ -1,0 +1,41 @@
+id,text,label,sentiment
+1,"Produk ini sangat bagus! Kualitas oke dan pengiriman cepat banget.",1,positif
+2,"Barang sudah sesuai deskripsi, penjual ramah dan responsif.",1,positif
+3,"Sangat puas dengan pembelian ini. Akan beli lagi.",1,positif
+4,"Mantap! Produk original dan harga terjangkau.",1,positif
+5,"Recommended banget! Packaging aman, barang tidak rusak.",1,positif
+6,"Kualitas bagus, sesuai ekspektasi. Pengiriman 2 hari.",1,positif
+7,"Penjual terpercaya, barang sesuai foto, oke lah.",1,positif
+8,"Suka banget sama produknya, warna dan ukuran pas.",1,positif
+9,"Bahan nyaman dipakai, jahitan rapi, puas!",1,positif
+10,"Barang cepat sampai, kondisi mulus. Bintang 5!",1,positif
+11,"Sudah order dua kali, selalu memuaskan.",1,positif
+12,"Produk berkualitas, sesuai harga yang dibayar.",1,positif
+13,"Penjual sangat kooperatif, masalah cepat diselesaikan.",1,positif
+14,"Senang banget, barang persis seperti gambar.",1,positif
+15,"Produk enak dipakai, ringan dan tidak panas.",1,positif
+16,"Barang jelek, tidak sesuai deskripsi sama sekali.",0,negatif
+17,"Kecewa berat. Barang sampai rusak dan penjual tidak respon.",0,negatif
+18,"Pengiriman sangat lambat, butuh 2 minggu baru sampai.",0,negatif
+19,"Produk palsu! Bukan original seperti yang dijanjikan.",0,negatif
+20,"Bahan kasar dan jahitan berantakan. Tidak worth it.",0,negatif
+21,"Sudah bayar tapi barang tidak sampai sampai sekarang.",0,negatif
+22,"Penjual tidak responsif, chat diabaikan terus.",0,negatif
+23,"Barang tidak sesuai ukuran yang dipesan.",0,negatif
+24,"Kualitas sangat buruk, cepat rusak setelah dipakai sekali.",0,negatif
+25,"Zonk! Foto bagus tapi aslinya mengecewakan.",0,negatif
+26,"Produk gagal fungsi, tidak seperti yang diiklankan.",0,negatif
+27,"Harga mahal tapi kualitas murahan, tidak direkomendasikan.",0,negatif
+28,"Barang datang sudah lecet dan kemasan rusak.",0,negatif
+29,"Penjual tipu-tipu, deskripsi tidak sesuai kenyataan.",0,negatif
+30,"Lambat banget, dan ketika sampai barang tidak lengkap.",0,negatif
+31,"Lumayan lah, tidak terlalu bagus tapi juga tidak buruk.",1,positif
+32,"Sesuai harapan, tidak ada yang perlu dikeluhkan.",1,positif
+33,"Oke sih, packaging kurang tapi produk oke.",1,positif
+34,"Agak lama pengirimannya tapi produk memuaskan.",1,positif
+35,"Boleh lah untuk harga segini, cukup puas.",1,positif
+36,"Kecewa dengan packaging-nya, tapi barang masih oke.",0,negatif
+37,"Produknya oke, tapi penjualnya kurang ramah.",1,positif
+38,"Cukup bagus, tapi ada sedikit cacat di sudutnya.",1,positif
+39,"Harga sesuai kualitas, tidak terlalu istimewa.",1,positif
+40,"Biasa saja, tidak sesuai ekspektasi dari foto.",0,negatif

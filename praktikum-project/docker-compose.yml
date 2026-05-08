@@ -1,0 +1,54 @@
+version: "3.9"
+
+services:
+  # ── Aplikasi Utama ──────────────────────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime          # gunakan stage runtime (multi-stage)
+    container_name: sentiment-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=/app/models/sentiment_model.pkl
+      - VECTORIZER_PATH=/app/models/vectorizer.pkl
+      - LOG_LEVEL=info
+    volumes:
+      - ./models:/app/models:ro   # mount model (read-only)
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+    networks:
+      - sentiment-net
+
+  # ── Mode Development (dengan hot-reload) ───────────────────────────────
+  api-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: builder          # gunakan stage builder (lebih lengkap)
+    container_name: sentiment-api-dev
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    ports:
+      - "8001:8000"
+    environment:
+      - MODEL_PATH=/app/models/sentiment_model.pkl
+      - VECTORIZER_PATH=/app/models/vectorizer.pkl
+      - LOG_LEVEL=debug
+    volumes:
+      - ./app:/app/app          # hot-reload: mount source code
+      - ./models:/app/models
+    networks:
+      - sentiment-net
+    profiles:
+      - dev                     # hanya aktif kalau: docker compose --profile dev up
+
+networks:
+  sentiment-net:
+    driver: bridge
